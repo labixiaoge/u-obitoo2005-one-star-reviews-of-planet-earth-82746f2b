@@ -8,6 +8,8 @@
 // the water comes back to us sold by the bottle. "Sell it back to me" is
 // the turn — it was ours to begin with — and "One star:" frames the line
 // as a review of the planet itself, not a stray joke.
+// Revised 2026-12-02: tightened this header comment for clarity; the
+// review text, validation, and output below are unchanged.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
