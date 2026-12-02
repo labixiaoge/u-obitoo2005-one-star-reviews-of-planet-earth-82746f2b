@@ -1,0 +1,1 @@
+{"description":"One-star review of Planet Earth, in a single line under 160 characters. A make.fun bounty entry.","license":"MIT","main":"main.ts","name":"one-star-review-planet-earth","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
